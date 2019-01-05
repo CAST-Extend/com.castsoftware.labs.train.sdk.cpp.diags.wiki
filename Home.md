@@ -1,0 +1,25 @@
+Welcome to the com.castsoftware.labs.train.sdk.cpp.diags wiki!
+
+>Warning: The Extension described in this document is delivered as-is. This Extension is made available by CAST User Community and governed by Open Source License. Please consider all necessary steps to validate and to test the Extension in your environment before using it in production.        
+The extension is published under GNU LGPL v3 open source license
+
+# Table of content
+- [Introduction](#introduction)
+- [In what situation should you install this extension?](#situation)
+- [Release Notes](#releasenotes)
+
+<a name="introduction"></a>
+# Introduction 
+This extension demonstrate several aspect of the Extension SDK. It is not intended to be deployed in production.    
+It is intended to serve as a quick start for custom quality rules development.        
+
+<a name="situation"></a>
+# In what situation should you install this extension?
+It should never be deployed in production.    
+OTOH, when you plan to add custom quality rules, you can duplicate this extension, change the extension id, name and other details, and duplicate the sample quality rule develivered in this template.    
+
+<a name="releasenotes"></a>
+# Extension versions Release Notes
+
+## Version 2.1.0
+Initial public version.
