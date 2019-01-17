@@ -1,6 +1,6 @@
 Welcome to the com.castsoftware.labs.train.sdk.cpp.diags wiki!
 
->Warning: The Extension described in this document is delivered as-is. This Extension is made available by CAST User Community and governed by Open Source License. Please consider all necessary steps to validate and to test the Extension in your environment before using it in production.        
+>Warning: The Extension described in this document is delivered as-is. This Extension is made available by CAST Labs and governed by Open Source License. Please consider all necessary steps to validate and to test the Extension in your environment before using it in production.        
 The extension is published under GNU LGPL v3 open source license
 
 # Table of content
@@ -11,14 +11,14 @@ The extension is published under GNU LGPL v3 open source license
 <a name="introduction"></a>
 # Introduction 
 This extension demonstrate several aspect of the Extension SDK. It is not intended to be deployed in production.    
-It is intended to serve as a quick start for C and C++ custom quality rules development.        
+It is intended to serve as a sample and then a quick start for C and C++ custom quality rules development.        
 Extension SDK official documentation is here : [CAST Extension SDK’s documentation](http://cast-projects.github.io/Extension-SDK/doc/index.html)
 
 <a name="situation"></a>
 # In what situation should you install this extension?
 It should never be deployed in production.    
-OTOH, when you plan to add custom quality rules, you can duplicate this extension, change the extension's id, name and other details, and duplicate the sample quality rule develivered in this template.    
-Custom properties as well as metric IDs should be allocated in custom ranges, with prior reservation.
+OTOH, when you plan to add custom quality rules, you can duplicate this extension, change the extension's id, name and other details, and duplicate the sample quality rule delivered in this template.    
+Custom properties IDs as well as metric IDs should be allocated in custom ranges, with prior reservation.
 
 <a name="releasenotes"></a>
 # Extension versions Release Notes
