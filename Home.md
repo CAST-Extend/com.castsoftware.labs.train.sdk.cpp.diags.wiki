@@ -25,3 +25,6 @@ Custom properties IDs as well as metric IDs should be allocated in custom ranges
 
 ## Version 2.1.0
 Initial public version.
+
+## Version 2.2.0
+Future version : use line by line reading of source files, instead of ReferenceFinder API.    
