@@ -23,8 +23,8 @@ Custom properties IDs as well as metric IDs should be allocated in custom ranges
 <a name="releasenotes"></a>
 # Extension versions Release Notes
 
-## Version 2.1.0
+## Version 1.0.1
 Initial public version.
 
-## Version 2.2.0
+## Version 1.1.0
 Future version : use line by line reading of source files, instead of ReferenceFinder API.    
