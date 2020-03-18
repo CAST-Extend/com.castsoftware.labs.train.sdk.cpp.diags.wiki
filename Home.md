@@ -28,7 +28,7 @@ Custom properties IDs as well as metric IDs should be allocated in custom ranges
 
 ## Version 1.0.2
 - Addition of file com.castsoftware.labs.train.sdk.cpp.diags\tests\SQL\SQL queries on local schema for QR design.sql   
-
+- Change in name : Training Custom diags with SDK - C/C++ sample (instead of CPP sample)   
 
 ## Version 1.1.0
 - Future version : use line by line reading of source files, instead of ReferenceFinder API.    
